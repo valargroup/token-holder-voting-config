@@ -55,7 +55,7 @@ try {
     cwd: root,
     run: async (file, args) => {
       ran = [file, ...args];
-      return { code: 1, stdout: JSON.stringify({ ok: false, findings: [finding(17, "key_mismatch")] }), stderr: "" };
+      return { code: 1, stdout: JSON.stringify({ ok: false, findings: [finding(17, "address_mismatch")] }), stderr: "" };
     },
   });
   assert.deepEqual(ran, [
@@ -63,7 +63,7 @@ try {
     "--chain-id", "zvote-1", "--allowed-key", `valargroup=${"P".repeat(43)}=`, "--chain-check", "https://prod.example", "--json",
   ]);
   assert.equal(result.error, "");
-  assert.deepEqual(result.findings, [finding(17, "key_mismatch")]);
+  assert.deepEqual(result.findings, [finding(17, "address_mismatch")]);
   const broken = await checkList(lists[0], "https://prod.example", {
     run: async () => ({ code: 1, stdout: "", stderr: 'unknown command "wallet-list"' }),
   });
@@ -74,9 +74,8 @@ try {
     not_registered: "not registered",
     suspended: "suspended",
     retired: "retired",
-    provider_mismatch: "registered with another provider",
     handle_mismatch: "registered with another handle",
-    key_mismatch: "registered with another key than the row's dk",
+    address_mismatch: "registered with another address than the row's",
   };
   const everyKind = renderIssueBody("vizor", [{ env: "stage", findings: Object.keys(kinds).map((kind, i) => finding(i + 1, kind)) }]);
   Object.values(kinds).forEach((words, i) => {
@@ -85,10 +84,10 @@ try {
   assert.ok(!everyKind.includes("reviewed_keys"));
 
   // Opening, updating, leaving and closing the wallet's issue.
-  const results = [{ env: "prod", walletId: "vizor", findings: [finding(17, "key_mismatch"), finding(23, "retired")] }];
+  const results = [{ env: "prod", walletId: "vizor", findings: [finding(17, "address_mismatch"), finding(23, "retired")] }];
   const body = renderIssueBody("vizor", results);
   assert.ok(body.startsWith(issueMarker("vizor")));
-  assert.match(body, /\| prod \| `17` \| `h17` \| registered with another key than the row's dk \| detail 17 \|/);
+  assert.match(body, /\| prod \| `17` \| `h17` \| registered with another address than the row's \| detail 17 \|/);
   assert.match(body, /\| prod \| `23` \| `h23` \| retired \| detail 23 \|/);
   // Nothing in it links an issue or mentions a GitHub user.
   assert.doesNotMatch(body, /#\d|@\w/);
@@ -104,7 +103,7 @@ try {
   assert.deepEqual(gh.calls, []);
 
   gh = fakeGitHub();
-  const stale = { number: 5, body: renderIssueBody("vizor", [{ env: "prod", findings: [finding(17, "key_mismatch")] }]) };
+  const stale = { number: 5, body: renderIssueBody("vizor", [{ env: "prod", findings: [finding(17, "address_mismatch")] }]) };
   assert.equal(await reconcileIssue(gh.github, "vizor", results, [stale]), "updated");
   assert.deepEqual(gh.calls.map((c) => `${c.method} ${c.path}`), ["PATCH /issues/5", "POST /issues/5/comments"]);
   assert.equal(gh.calls[0].body.body, body);

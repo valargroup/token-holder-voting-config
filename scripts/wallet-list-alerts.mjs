@@ -4,7 +4,7 @@
 // For every <env>/wallets/<wallet_id>/list.json it runs `voting-config
 // wallet-list verify --chain-check` against the environment's chain, which
 // reports each listed delegate whose entry is missing, suspended or retired,
-// or has another provider, handle or key than its row. It then keeps one
+// or has another handle or address than its row. It then keeps one
 // open issue per wallet, also labelled `wallet:<wallet_id>`, listing those
 // findings: it opens the issue, updates it and comments when the findings
 // change, and closes it once every check of that wallet comes back clean. A failed check fails the run, and its
@@ -29,9 +29,8 @@ const KIND_WORDS = {
   not_registered: "not registered",
   suspended: "suspended",
   retired: "retired",
-  provider_mismatch: "registered with another provider",
   handle_mismatch: "registered with another handle",
-  key_mismatch: "registered with another key than the row's dk",
+  address_mismatch: "registered with another address than the row's",
 };
 
 /** The label each wallet's issue also carries, for its team to follow. */
