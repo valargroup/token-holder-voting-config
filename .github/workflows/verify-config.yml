@@ -86,12 +86,11 @@ permissions:
   contents: read
 
 env:
-  # The pinned verifier release and the SHA-256 of its asset. Wallet lists and
-  # extensions.proxy_delegation_v1 need the first vote-sdk release with the
-  # proxy delegation tooling (`voting-config wallet-list`). v1.3.0-rc.2
-  # predates it, so CI fails a wallet list or the extension until that release
-  # and its hash go here. The deploy, monitor and wallet list alert workflows
-  # pin the same release; bump them together.
+  # The pinned verifier release and the SHA-256 of its asset. Wallet lists
+  # need the first vote-sdk release with the proxy delegation tooling
+  # (`voting-config wallet-list`). v1.3.0-rc.2 predates it, so CI fails a
+  # wallet list until that release and its hash go here. The deploy, monitor
+  # and wallet list alert workflows pin the same release; bump them together.
   VOTE_SDK_TAG: v1.3.0-rc.2
   VOTING_CONFIG_ASSET: voting-config-linux-amd64
   VOTING_CONFIG_SHA256: 40c2be2b97e27f2743f9f34107be7c21d9acd9d918bfda7ce61e0070d2f9fb77
