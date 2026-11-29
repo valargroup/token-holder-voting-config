@@ -3,7 +3,7 @@ name: Wallet list alerts
 # Checks every wallet list's delegates against each environment's chain once a
 # day and keeps one issue per wallet open while a listed delegate needs a
 # re-review: its entry is missing, suspended or retired, or has another
-# provider, handle or key than its row (scripts/wallet-list-alerts.mjs).
+# handle or address than its row (scripts/wallet-list-alerts.mjs).
 
 on:
   schedule:
