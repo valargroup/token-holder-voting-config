@@ -91,6 +91,17 @@
     "vote_server": "v1"
   },
   "rounds": {
+    "095338dee37c7d27148ce3334d0b7500796a59a2a54ddf9822d382529be4c311": {
+      "auth_version": 2,
+      "ea_pk": "kUjQtQIj8o5PRHN9oJHha8IU459rl81gm224LisGbZ8=",
+      "signatures": [
+        {
+          "key_id": "valargroup",
+          "alg": "ed25519",
+          "sig": "5kcVDD/Bt3hXVL65/PXbh/NoG3HPfhm7C7WA8+o6ZPqGU7oACr2lA5sCtilFDQbX//xiuy5RBs0X7rCqftiBDQ=="
+        }
+      ]
+    },
     "16eef7ebc77e0e04fb1c7329abfcc390f4a0c002964671ebb360914a3e5a3f11": {
       "auth_version": 2,
       "ea_pk": "wRS3/XKonR3xOxttb2zir4omb1zGmYuRWZzl+cHbIBs=",
