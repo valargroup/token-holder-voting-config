@@ -286,6 +286,17 @@
           "sig": "WIkG0Wdlb15VWgbDeZGsjktdhW9zUlPsrI3DL/RJH4Oj8fSHOI9Sy1a0r8fJ12n2jGv3HbET4HrYfzlL0ruMAA=="
         }
       ]
+    },
+    "fd358109dc9d14ed72d7fcad3cdb8dd4c926a57588a2b6d348775e9108381729": {
+      "auth_version": 2,
+      "ea_pk": "mCSbughlmtRR01JFi6dWZQmEIWilmttxDkfTGW8HnRQ=",
+      "signatures": [
+        {
+          "key_id": "valargroup",
+          "alg": "ed25519",
+          "sig": "w1Gpp4NhJgWL21zv2xsmgw/F6tipslbTitK5prm0/nhMoS9/yJXREO61x+GNjt83IIFVX6FjtileBM0EtJhMDA=="
+        }
+      ]
     }
   }
 }
