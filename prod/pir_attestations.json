@@ -12,6 +12,11 @@
       "key_id": "valargroup",
       "alg": "ed25519",
       "sig": "t6hm7BhvZUl8R5mTnEJnG8wvS9qwdL4Ny8sZv5jRW9oeteQ2eXdW2PkjjCGAuZhWWU7iNjJwHoIieODkihYJAg=="
+    },
+    {
+      "key_id": "zz-not-pinned",
+      "alg": "ed25519",
+      "sig": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
     }
   ]
 }
