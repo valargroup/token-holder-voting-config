@@ -199,6 +199,17 @@
         }
       ]
     },
+    "581959f94373f7686b4025fd4ada918ab782d33b733542145bf3774510926d0c": {
+      "auth_version": 2,
+      "ea_pk": "CN+QJohs7nzmKP8Y+Zji/sKGsJiwWIGbbh9wivDKoSE=",
+      "signatures": [
+        {
+          "key_id": "valargroup",
+          "alg": "ed25519",
+          "sig": "Pj/wnGBsxr1LHstNHbkAAt1XZ6B6RVVirPd0gYhlOSRw3ZXSM0O/7zuYIptrqBeKN0QymNEwa0t166GBe0tlDg=="
+        }
+      ]
+    },
     "71863e04e6fa0777035c9b31f5064be344c2f1e00f83b1226c4e8f8dc80fe928": {
       "auth_version": 2,
       "ea_pk": "pIyeVuGRZc7HjjNpFXAp2nIABDBWLU3g5p/q4VQ86Ck=",
