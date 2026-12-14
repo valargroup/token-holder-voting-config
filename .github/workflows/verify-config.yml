@@ -106,11 +106,11 @@ jobs:
 
       # This verifies only repository-local, deterministic config rules:
       # - each dynamic config parses and has the expected wrapper shape
-      # - every round id is valid lowercase hex
+      # - every round id is lowercase hex and a canonical Pallas field element
       # - each static config has the expected static config shape
       #   and a non-empty trusted Ed25519 public-key array
-      # - staging round signatures verify; production round authentication
-      #   is left to wallets so historical signatures do not block publication
+      # - round authentication is left to wallets for prod and stage, so
+      #   signatures over an older PIR layout do not block publication
       #
       # It does not query the chain. Wallets still perform the runtime check that
       # the signed ea_pk in this file matches the ea_pk returned by the chain for
