@@ -141,6 +141,17 @@
         }
       ]
     },
+    "0525b6493cee270a49a7de733d504ada9954a37659fbec86c664438da83cf731": {
+      "auth_version": 2,
+      "ea_pk": "pkQzBAVH+iMznUpLulXq3qDl0dCfr1JEhrudjgLJ+S4=",
+      "signatures": [
+        {
+          "key_id": "valar-test-keplr-derived",
+          "alg": "ed25519",
+          "sig": "U9dXFh8YrOdBptK6Y9gfEXQQ1vK76NB/w1FnkqDJX/IFwP+iuha19ckSkHYsNDm7w+g8igfeB+wWrzmdRSHYDA=="
+        }
+      ]
+    },
     "0564cccc58af13d1babc94d03dbd52c62c39d2e924c36f223307ba290dbebc30": {
       "auth_version": 2,
       "ea_pk": "YeVP5r7xD1C430GGAeKcJvp+5vgPwnaAsPa2f4pmxrc=",
