@@ -17,9 +17,9 @@
     }
   ],
   "pir_layout": {
-    "pir_depth": 19,
+    "pir_depth": 20,
     "tier0_layers": 12,
-    "tier1_layers": 7,
+    "tier1_layers": 8,
     "poly_len": 4096
   },
   "supported_versions": {
@@ -1853,17 +1853,6 @@
           "key_id": "valar-test-keplr-derived",
           "alg": "ed25519",
           "sig": "DE4+kdBQAQfPGyLQGvVe84ou5a/dCiCkXv01h09/gbPq5dr64yvwUFgS2s56lul2L44+jVLnQ3YC6VG7ys0CDw=="
-        }
-      ]
-    },
-    "4ead7e7a39a996e24101ed71bb16654cab987c17470bcfc5c50ec04eead08b91": {
-      "auth_version": 2,
-      "ea_pk": "AIUOgDg4jfZVo65smK7lNv6uxiLtBRlclGxCXLqM6lg=",
-      "signatures": [
-        {
-          "key_id": "valar-test",
-          "alg": "ed25519",
-          "sig": "8vwfair6EyEeEswoIxRegccyyxVOJnqFJGpePov9RE7WGcKE/W/DUuvcHc19acx8iql/zHXTBsb42c5kJAy+CA=="
         }
       ]
     },
