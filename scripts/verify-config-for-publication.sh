@@ -5,11 +5,12 @@ set -euo pipefail
 dynamic_config="$1"
 static_config="$2"
 
-if [[ "$dynamic_config" != prod/dynamic-voting-config.json ]]; then
-  exec voting-config verify --config "$dynamic_config" --static-config "$static_config"
-fi
+case "$dynamic_config" in
+  prod/dynamic-voting-config.json | stage/dynamic-voting-config.json) ;;
+  *) exec voting-config verify --config "$dynamic_config" --static-config "$static_config" ;;
+esac
 
-# Historical production signatures may bind an older global PIR layout.
+# Historical prod and stage signatures may bind an older global PIR layout.
 # Keep wrapper/static-config validation, but leave round authentication to
 # wallets. Only this temporary validation copy omits rounds; publication uses
 # the original file, including every signature.
@@ -22,4 +23,4 @@ jq --exit-status '
   else .rounds = {} end
 ' "$dynamic_config" > "$validation_config"
 voting-config verify --config "$validation_config" --static-config "$static_config"
-printf 'Production config structure verified; round signatures are checked by wallets\n'
+printf 'Config structure verified; round signatures are checked by wallets\n'
