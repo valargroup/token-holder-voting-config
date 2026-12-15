@@ -1592,6 +1592,17 @@
         }
       ]
     },
+    "444594be02d597a162efbe3d29b5452008e972196296a9cfd1d4402e43a8bf24": {
+      "auth_version": 2,
+      "ea_pk": "8Ctkpafh8x1P8zLC2pvgZ39Ln0x6zBlVjtlEdPIA0Cc=",
+      "signatures": [
+        {
+          "key_id": "zodl-stage-vote-manager",
+          "alg": "ed25519",
+          "sig": "pbOpDlQ0XPdck+TuFBKWFD72ixWENRGmDz8aawrBpQUztstm9uPks/i82sRiJ/el6pytRpSbdn94BdZfQLGrAQ=="
+        }
+      ]
+    },
     "44aee6d12defd931fbe94596bcde3071c192846c3aa57cb5e812bbbc758c0812": {
       "auth_version": 2,
       "ea_pk": "FrsVAJDW8tzUUY9TslOjKwvouXFGQ0QtHaJJ1cmnhhg=",
