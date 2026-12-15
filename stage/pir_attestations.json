@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "payload": {
-    "config_sha256": "89ce1d057f71904fe010d8fa6f154c6f89f90d67158ff8ac811df754b420b952",
+    "config_sha256": "2f045ca1414afa8639415cab82539f0613403ac9dd8bd51fb4183e0bc85e8beb",
     "linux_amd64_sha256": "919df8cc8d89a19827db290874e2792f4d05f89f8bdefd4b6cbbad34302376c9",
     "linux_arm64_sha256": "fa0b63d1e4ed5da8550ae0214813d376bdfb48828a830f6c0123ee20446f2cc7",
-    "snapshot_manifest_sha256": "76e1f1ac76e48d376cb044850aec07d8be9ec0fd52b0defcf94049de7afafab6",
+    "snapshot_manifest_sha256": "03802714c4540c13b1917e4e76473e2fb4d20cacb928a1a8476e71a8e5c3fd46",
     "service_sha256": "62bc266e40eca4224fbfe12e9bc39f15a68e454be428f3ac78b9d268594cb847"
   },
   "signatures": [
     {
       "key_id": "valargroup",
       "alg": "ed25519",
-      "sig": "P1qJFBo8M+OIwGiFItvnfBmKuGyEEE+oGeIWl0jKKo0YdPj4d0l8IJBieiOUL4Ps3tVke0X/7i9pdPd449HXDg=="
+      "sig": "FiO+7sJvoRVDpJynDW86i+X/SjqgLfKd+LZ1BTlphuN86QImXn0JpHeZZlJeaAf6roofU+qizBqr9Z1cuYGjCg=="
     }
   ]
 }
