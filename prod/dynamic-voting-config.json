@@ -214,6 +214,11 @@
           "key_id": "valargroup",
           "alg": "ed25519",
           "sig": "1jfPT1qk6No9d14ChU/OiXzJ3LNs/rAO+gzCOxnWxAITXe6rmk1yWoW2Da1Ed9xTYUqtCIn/5UeMJRQUML0MBA=="
+        },
+        {
+          "key_id": "zodl",
+          "alg": "ed25519",
+          "sig": "PY99vqrU/WU1YvMzcBIN9OMQAs8e2GRCCrz2yfoNuaZxQRaqa6R+Cgvci/G32xTBvHuE09QmYWwKh6oVHuTSAQ=="
         }
       ]
     },
