@@ -100,8 +100,8 @@ mutate prod/v2-static-voting-config.json \
   '.trusted_keys |= map(if .key_id == "valargroup" then .pubkey = "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=" else . end)'
 expect_rejected pubkey-changed-in-v2 "  differs between v1 and v2: valargroup"
 
-# Staging is checked too, not just production.
-mutate stage/v2-static-voting-config.json '.trusted_keys |= map(select(.key_id != "valar-test"))'
+# Rename one staging key so this check still exercises a mismatch after rotations.
+mutate stage/v2-static-voting-config.json '.trusted_keys[0].key_id += "-renamed"'
 expect_rejected stage-divergence \
   "stage/static-voting-config.json and stage/v2-static-voting-config.json must trust the same keys"
 
