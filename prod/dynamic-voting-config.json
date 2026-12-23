@@ -260,6 +260,22 @@
         }
       ]
     },
+    "58b1da994f3d3cf5f45db33e289aac9692191340408eddb15c6dc6710275c104": {
+      "auth_version": 2,
+      "ea_pk": "TwOJqd+qHPgTRY7l3igILGw1iM2054ZKGuvPd0keAQ0=",
+      "signatures": [
+        {
+          "key_id": "zodl",
+          "alg": "ed25519",
+          "sig": "MfuljUbNEDTVuuXUvFDVHgdxA5q+SMrUp9a+4Ho9ive3bdy51M1T2ZPTDYtWPBfHMRi439tw9DPsUVc64nP+BQ=="
+        },
+        {
+          "key_id": "valargroup",
+          "alg": "ed25519",
+          "sig": "jGpjll+dVpoGkJofEdmI7q/ItZnOmeFLap6qPQPJdfjTWoOKhOHdmXjVx4NaUJABMbxICnAgkVBHSCfHjXuxCQ=="
+        }
+      ]
+    },
     "71863e04e6fa0777035c9b31f5064be344c2f1e00f83b1226c4e8f8dc80fe928": {
       "auth_version": 2,
       "ea_pk": "pIyeVuGRZc7HjjNpFXAp2nIABDBWLU3g5p/q4VQ86Ck=",
@@ -389,17 +405,6 @@
           "key_id": "valargroup",
           "alg": "ed25519",
           "sig": "w1Gpp4NhJgWL21zv2xsmgw/F6tipslbTitK5prm0/nhMoS9/yJXREO61x+GNjt83IIFVX6FjtileBM0EtJhMDA=="
-        }
-      ]
-    },
-    "58b1da994f3d3cf5f45db33e289aac9692191340408eddb15c6dc6710275c104": {
-      "auth_version": 2,
-      "ea_pk": "TwOJqd+qHPgTRY7l3igILGw1iM2054ZKGuvPd0keAQ0=",
-      "signatures": [
-        {
-          "key_id": "zodl",
-          "alg": "ed25519",
-          "sig": "MfuljUbNEDTVuuXUvFDVHgdxA5q+SMrUp9a+4Ho9ive3bdy51M1T2ZPTDYtWPBfHMRi439tw9DPsUVc64nP+BQ=="
         }
       ]
     }
