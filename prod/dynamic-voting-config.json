@@ -391,6 +391,17 @@
           "sig": "w1Gpp4NhJgWL21zv2xsmgw/F6tipslbTitK5prm0/nhMoS9/yJXREO61x+GNjt83IIFVX6FjtileBM0EtJhMDA=="
         }
       ]
+    },
+    "58b1da994f3d3cf5f45db33e289aac9692191340408eddb15c6dc6710275c104": {
+      "auth_version": 2,
+      "ea_pk": "TwOJqd+qHPgTRY7l3igILGw1iM2054ZKGuvPd0keAQ0=",
+      "signatures": [
+        {
+          "key_id": "zodl",
+          "alg": "ed25519",
+          "sig": "MfuljUbNEDTVuuXUvFDVHgdxA5q+SMrUp9a+4Ho9ive3bdy51M1T2ZPTDYtWPBfHMRi439tw9DPsUVc64nP+BQ=="
+        }
+      ]
     }
   }
 }
