@@ -5870,6 +5870,17 @@
         }
       ]
     },
+    "efbc590a95f9ef52378e06233f9e7191d297702755d2ee983c979575900ae92d": {
+      "auth_version": 2,
+      "ea_pk": "cU3A/Q54fZ4rqF7SyMbW6ElIwe6XduzB0vSRGrt0Iak=",
+      "signatures": [
+        {
+          "key_id": "keplr:sv1xyl43py00xx2ek4dcsp9etge9hk4wpzr09jvry",
+          "alg": "ed25519",
+          "sig": "RZCtXmAkgPAN2oWt25yx7SbKhRlMcIg+J+MTu8Hl78FeeaCQaW7l5UVVixeChpaPeSl7EeGzWtnstxUamAnTBA=="
+        }
+      ]
+    },
     "f0e3dd4d050e850f7678cf6198d3b3bf93b2183545397fef0b9967a1ba7c0416": {
       "auth_version": 2,
       "ea_pk": "+iuI9sTc5QiPU2DMeCCU+qmMJPqRXWgjTovqBY/zkCo=",
