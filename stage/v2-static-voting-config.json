@@ -22,6 +22,12 @@
       "alg": "ed25519",
       "pubkey": "206aVDiUQXNcABOFuHD96E6/xSkt6USMjoFxsFmLNS0=",
       "notes": "derived key for sv1w320lwj6e3fquxtpqtl7yzgxd7vk7t3t36fvwj"
+    },
+    {
+      "key_id": "keplr:sv1xyl43py00xx2ek4dcsp9etge9hk4wpzr09jvry",
+      "alg": "ed25519",
+      "pubkey": "XUTWiOaolshIIKquuGO3xEKY6gwkNQTw/r5Tpbog7Hc=",
+      "notes": "derived key for sv1xyl43py00xx2ek4dcsp9etge9hk4wpzr09jvry"
     }
   ]
 }
